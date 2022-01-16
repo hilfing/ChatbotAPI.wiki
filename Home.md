@@ -9,15 +9,6 @@
  Has history function and debugging with logs.  
  Support multiple bot instances with different settings  
  
- ## Python  
-
- 
- 
- ## Node JS  
-
- 
-
-
 
  PackageWebsite - [ChatbotAPI on Pypi](https://pypi.org/project/ChatbotAPI/)  |  [ChatbotAPI on NPM JS](https://www.npmjs.com/package/chatbotapi)  
  AuthorWebsite - [PaulStudios](https://paulstudios.great-site.net)  
