@@ -19,22 +19,34 @@
  7. Voila! It works! Now enjoy your AI chatbot.  
  Thats All  
  
-##Docs  
-`bot = ChatBotAPI.chatbasics.Chatbot(string[1], string[2], string[3], boolean[1], boolean[2])` -  
+## Docs  
+### `bot = ChatBotAPI.chatbasics.Chatbot(string[1], string[2], string[3], boolean[1], boolean[2])` -  
                      string[1] is the Brain ID  
                      string[2] is the API Key  
                      string[3] is the Bot Name  
                      boolean[1] is the history switch  
                      boolean[2] is the debug switch  
-`author()` - Returns the author name of this library  
-`link()` - Returns the Github link of this library  
-`getcreds` - Gets the bots properties in json format.
-`spellcheck(boolean)` - Turns the spellchecker on or off. 
-`printlogs(string)` - Writes the logs to a file.  
-                     Filename must include extension(Recommended .txt or .log)  
-                     Default filename is Chatbot.log  
-                     Only works when debug is turned on
-`gethistory(int)` - Returns history in a list format  
-                    Length argument must be even and smaller than length of history.  
-                    Default length is all.
-                    Only works when history has been turned off  
+  
+### `author()` -  
+Returns the author name of this library  
+  
+### `link()` -  
+Returns the Github link of this library  
+  
+### `getcreds` -  
+Gets the bots properties in json format.
+  
+### `spellcheck(boolean)` -  
+Turns the spellchecker on or off. 
+  
+### `printlogs(string)` -  
+Writes the logs to a file.  
+Filename must include extension(Recommended .txt or .log)  
+Default filename is Chatbot.log  
+Only works when debug is turned on  
+  
+### `gethistory(int)` -  
+Returns history in a list format  
+Length argument must be even and smaller than length of history.  
+Default length is all.
+Only works when history has been turned off  
