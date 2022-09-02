@@ -49,7 +49,7 @@ Only works when debug is turned on
 Returns history in a list format  
 Length argument must be even and smaller than length of history.  
 Default length is all.
-Only works when history has been turned off  
+Only works when history has been turned on  
 Recommend to use in a for loop like this  
 ```
 his = bot.gethistory()
